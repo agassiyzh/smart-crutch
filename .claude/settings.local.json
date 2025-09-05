@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pio run:*)",
+      "Read(//Users/yuzhuohui/.platformio/penv/bin/**)",
+      "Bash(~/.platformio/penv/bin/pio run)",
+      "Bash(idf.py set-target:*)",
+      "Bash(source:*)",
+      "Bash(idf.py build:*)",
+      "Bash(python:*)",
+      "Bash(. /Users/yuzhuohui/esp/v5.4.1/esp-idf/export.sh:*)",
+      "Bash($IDF_PATH/tools/idf.py build)",
+      "Bash(echo:*)",
+      "Bash(rm:*)",
+      "Bash(find:*)",
+      "Bash(chmod:*)",
+      "Bash(/Users/yuzhuohui/esp/v5.4.1/esp-idf/tools/idf.py build:*)",
+      "Bash(grep:*)",
+      "Bash(idf.py fullclean:*)",
+      "Bash(idf.py flash:*)"
+    ],
+    "deny": [],
+    "ask": [],
+    "additionalDirectories": [
+      "/Users/yuzhuohui/esp"
+    ]
+  }
+}

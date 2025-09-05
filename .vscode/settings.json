@@ -1,0 +1,17 @@
+{
+  "idf.pythonInstallPath": "/opt/homebrew/bin/python3",
+  "idf.espIdfPath": "/Users/yuzhuohui/esp/v5.4.1/esp-idf",
+  "idf.toolsPath": "/Users/yuzhuohui/.espressif",
+  "idf.openOcdConfigs": [
+    "interface/ftdi/esp32_devkitj_v1.cfg",
+    "target/esp32s3.cfg"
+  ],
+  "idf.customExtraVars": {
+    "OPENOCD_SCRIPTS": "/Users/yuzhuohui/.espressif/tools/openocd-esp32/v0.12.0-esp32-20230921/openocd-esp32/share/openocd/scripts",
+    "ESP_ROM_ELF_DIR": "/Users/yuzhuohui/.espressif/tools/esp-rom-elfs/20230320/",
+    "IDF_TARGET": "esp32s3"
+  },
+  "idf.monitorPort": "/dev/tty.wchusbserial595B0996331",
+  "idf.port": "/dev/tty.wchusbserial595B0996331",
+  "idf.flashType": "UART"
+}
